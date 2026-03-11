@@ -1,0 +1,6 @@
+Idee de afacere cu ajutorul AI: Dezvoltarea unei aplicatii care sa analizeze postarile(comentariile) publice facute de oameni pe diverse aplicatii si site-uri si conform unor pattern-uri psihologice identificate in postarile lor sa identifice persoanele cu potential sinucigas sau care sunt depresive pentru a putea fi ajutate prin semnalarea acestor probleme persoanelor din anturajul lor sau chiar autoritatilor. Aceasta aplicatie s-ar putea instala de catre parinti sau rude pe telefoanele copiilor/persoanelor cu probleme si ar produce alerte la identificarea unorr postari care s-ar incadra in aceasta clasa de risc.
+Am folosi AI pentru:
+1. a genera pattern-urile de identificare a problemelor psihologice din texte.
+2. a dezvolta aplicatia pe mai multe sisteme de operare de pe telefoane (Android, etc).
+3. a centraliza aceste texte intr-o baza de date care ar ajuta in timp la o identificare ulterioara mai rapda a acestor pattern-uri.
+4. a analiza situatiile sau momentele care declanseaza aparitia acestor manifestari pentru viitoare cercetari medicale.
